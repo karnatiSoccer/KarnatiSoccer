@@ -27,7 +27,7 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=karnatiSoccer&show_icons=true&locale=en" alt="code-withkarnatiSoccer" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshu1976&" alt="code-withpriyanshu" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=karnatiSoccer&" alt="code-withkarnatiSoccer" /></p>
 
 <img align="right" alt="Coding" width="800" src="https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg">
 
