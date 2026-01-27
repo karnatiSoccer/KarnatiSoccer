@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Nextjs and Backend**
 
-- 👨‍💻 All of my projects are available at [https://rresumee.netlify.app/](https://rresumee.netlify.app/)
+- 👨‍💻 All of my projects are available at
 
 - 💬 Ask me about **React and DSA**
 
